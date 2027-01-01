@@ -236,7 +236,7 @@ jobs:
     if: github.event.repository.fork == false && github.event_name != 'pull_request'
     strategy:
       matrix:
-        os: [ubuntu-22.04]
+        os: [ubuntu-24.04]
         java: [temurin@17]
     runs-on: ${{ matrix.os }}
     steps:
@@ -277,7 +277,7 @@ jobs:
     name: Generate Site
     strategy:
       matrix:
-        os: [ubuntu-22.04]
+        os: [ubuntu-24.04]
         java: [temurin@17]
     runs-on: ${{ matrix.os }}
     steps:
@@ -323,7 +323,7 @@ jobs:
     name: Generate coverage report (2.13 JVM only)
     strategy:
       matrix:
-        os: [ubuntu-22.04]
+        os: [ubuntu-24.04]
         java: [temurin@17]
     runs-on: ${{ matrix.os }}
     steps:
